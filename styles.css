@@ -365,6 +365,7 @@ h1.name {
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: -.02em;
+  white-space: nowrap;
   margin-bottom: 1.1rem
 }
 
